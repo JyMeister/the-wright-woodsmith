@@ -33,6 +33,7 @@ li {
 nav {
     display: flex;
     justify-content: space-between;
+    align-items: center;
     padding: 1rem;
     margin: 0;
     left: 0;
@@ -40,6 +41,20 @@ nav {
     top: 0;
     background-color: var(--transparent-background);
     position: fixed;
+    
+}
+
+.nav-list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.25rem;
+    width: 100%;
+}
+
+.logo {
+    height: 100px;
+    width: auto;
 }
 
 .social-icons {
