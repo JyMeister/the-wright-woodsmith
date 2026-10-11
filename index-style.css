@@ -1,11 +1,13 @@
 :root {
     --background-image: url('images/ww-background-img.png');
     --transparent-background: rgba(24, 13, 9, 0.847);
+    --border-outline: 2px solid #fff;
 }
 
 html {
     background-image: var(--background-image);
     background-color: #000;
+    background-attachment: fixed;
 }
 
 body {
@@ -54,7 +56,7 @@ ul {
 section {
     text-align: center;
     margin: 2rem 15rem;
-    border: 2px solid #fff;
+    border: var(--border-outline);
 }
 
 video {
@@ -62,7 +64,7 @@ video {
     margin: 0 auto;
     max-width: 100%;
     height: auto;
-    border: 2px solid #fff;
+    border: var(--border-outline);
 }
 
 .header {
@@ -78,8 +80,17 @@ video {
     padding: 2rem;
 }
 
+.option {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem;
+    border: var(--border-outline);
+    background-color: var(--transparent-background);
+}
+
 .custom-step {
-    border: 2px solid #fff;
+    border: var(--border-outline);
     padding: 1rem;
     background-color: var(--transparent-background);
 }
@@ -90,7 +101,7 @@ form {
     align-items: center;
     gap: 1rem;
     padding: 2rem;
-    border: 2px solid #fff;
+    border: var(--border-outline);
     background-color: var(--transparent-background);
     margin: 2rem 20rem;
 }
@@ -108,7 +119,7 @@ footer {
 }
 
 
-/* Media Queries for Responsive Design */
+/* Media Queries for Responsive Design 
 @media (min-width: 480px) {
     section {
         margin: 2rem 0;
@@ -151,3 +162,4 @@ footer {
         margin: 2rem 10rem;
     }
 }
+    */
