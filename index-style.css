@@ -1,7 +1,8 @@
 :root {
     --background-image: url('images/ww-background-img.png');
     --transparent-background: rgba(24, 13, 9, 0.847);
-    --border-outline: 2px solid #fff;
+    --border-outline: 2px solid #4c490e;
+    --body-color: #d0bfa9;
 }
 
 html {
@@ -19,6 +20,7 @@ body {
 a {
     color: #fff;
     text-decoration: none;
+    color: var(--body-color);
 }
 
 a:hover {
@@ -39,7 +41,7 @@ nav {
     left: 0;
     right: 0;
     top: 0;
-    background-color: var(--transparent-background);
+    background-color: rgb(27, 16, 3);
     position: fixed;
     
 }
@@ -48,8 +50,13 @@ nav {
     display: flex;
     justify-content: center;
     align-items: center;
-    font-size: 1.25rem;
+    font-size: 1.5rem;
     width: 100%;
+    
+
+    font-family: "Fredericka the Great", serif;
+    font-weight: 400;
+    font-style: normal;
 }
 
 .logo {
@@ -66,12 +73,14 @@ ul {
     display: flex;
     justify-content: center;
     gap: 2rem;
+    
 }
 
 section {
     text-align: center;
     margin: 2rem 15rem;
     border: var(--border-outline);
+   
 }
 
 video {
@@ -85,7 +94,47 @@ video {
 .header {
     text-align: center;
     padding: 2rem;
-    margin-top: 8rem;
+    margin-top: 10rem;
+    
+}
+
+h1 {
+    font-family: "Fredericka the Great", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 3rem;
+    margin-bottom: 1rem;
+
+    text-shadow: 5px 5px 3px rgba(0, 0, 0, 0.974);
+}
+
+h2 {
+    font-family: "Fredericka the Great", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+
+}
+
+h3 {
+    font-family: "Fredericka the Great", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+
+}
+
+p {
+    font-family: "Pangolin", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+
+    color: rgb(208, 191, 169);
+
 }
 
 .product-grid {
@@ -121,6 +170,14 @@ form {
     margin: 2rem 20rem;
 }
 
+label {
+    font-family: "Fredericka the Great", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.25rem;
+    
+}
+
 
 
 footer {
@@ -130,7 +187,7 @@ footer {
     bottom: 0;
     left: 0;
     right: 0;
-    border: 2px solid #fff;
+    
 }
 
 
