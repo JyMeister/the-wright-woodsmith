@@ -137,6 +137,23 @@ p {
     color: rgb(208, 191, 169);
 }
 
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin: 1rem;
+    border: var(--border-outline);
+    align-items: center;
+}
+
+.gallery-grid img {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+    height: auto;
+    border: var(--border-outline);
+}
+
 
 
 
@@ -152,4 +169,29 @@ footer {
     left: 0;
     right: 0;
     
+}
+
+/* Lightbox styles */
+
+.expandable {
+  width: 250px;
+  cursor: zoom-in;
+}
+
+#lightbox {
+  margin: auto;          /* keeps it centered, even with a CSS reset */
+  padding: 0;
+  border: none;
+  background: transparent;
+}
+
+#lightbox::backdrop {
+  background: rgba(0, 0, 0, 0.85);
+}
+
+#lightbox-img {
+  display: block;
+  max-width: 90vw;
+  max-height: 90vh;
+  cursor: zoom-out;
 }
