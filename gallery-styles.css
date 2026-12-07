@@ -1,7 +1,7 @@
 :root {
     --background-image: url('images/ww-background-img.png');
     --transparent-background: rgba(8, 8, 8, 0.361);
-    --border-outline: 2px solid #32300a;
+    --border-outline: 2px solid #32300a8e;
     --body-color: rgb(208, 191, 169);
 }
 
@@ -78,18 +78,11 @@ ul {
 
 section {
     text-align: center;
-    margin: 2rem 15rem;
+    margin: 10rem 15rem;
     border: var(--border-outline);
     background-color: var(--transparent-background);
 }
 
-video {
-    display: block;
-    margin: 0 auto;
-    max-width: 100%;
-    height: auto;
-    border: var(--border-outline);
-}
 
 .header {
     text-align: center;
@@ -137,24 +130,29 @@ p {
     color: rgb(208, 191, 169);
 }
 
+
+
+
+
 .gallery-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     gap: 1rem;
-    margin: 1rem;
-    border: var(--border-outline);
-    align-items: center;
+    margin: 2rem;
+
 }
 
 .gallery-grid img {
     display: block;
-    margin: 0 auto;
-    max-width: 100%;
-    height: auto;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
     border: var(--border-outline);
 }
 
-
+.expandable {
+    cursor: zoom-in;
+}
 
 
 
@@ -194,4 +192,39 @@ footer {
   max-width: 90vw;
   max-height: 90vh;
   cursor: zoom-out;
+}
+
+.lightbox-nav {
+    position: fixed;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    font-size: 2rem;
+    padding: 0.5em 0.7em;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+.nav:hover {
+    background: rgba(0, 0, 0, 0.8);
+}
+
+#prev {
+    left: 16px;
+    background: rgba(62, 62, 45, 0.807);
+}
+
+#prev:hover {
+    background: rgba(124, 124, 91, 0.807);
+}
+
+#next {
+    right: 16px;
+    background: rgba(62, 62, 45, 0.807);
+}
+
+#next:hover {
+    background: rgba(124, 124, 91, 0.807);
 }

@@ -1,7 +1,7 @@
 :root {
     --background-image: url('images/ww-background-img.png');
     --transparent-background: rgba(8, 8, 8, 0.361);
-    --border-outline: 2px solid #32300a;
+    --border-outline: 2px solid #32300a8e;
     --body-color: rgb(208, 191, 169);
 }
 
