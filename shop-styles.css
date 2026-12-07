@@ -1,0 +1,131 @@
+:root {
+    --background-image: url('images/ww-background-img.png');
+    --transparent-background: rgba(8, 8, 8, 0.361);
+    --border-outline: 2px solid #32300a8e;
+    --body-color: rgb(208, 191, 169);
+}
+
+html {
+    background-image: var(--background-image);
+    background-color: #000;
+    background-attachment: fixed;
+}
+
+body {
+    color: #fff;
+    margin: 0;
+    
+}
+
+a {
+    color: #fff;
+    text-decoration: none;
+    color: var(--body-color);
+}
+
+a:hover {
+    color: #9d5600;
+}
+
+li {
+    list-style-type: none;
+    
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    margin: 0;
+    left: 0;
+    right: 0;
+    top: 0;
+    background-color: rgb(27, 16, 3);
+    position: fixed;
+    
+}
+
+.nav-list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    width: 100%;
+    
+
+    font-family: "Fredericka the Great", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.logo {
+    height: 100px;
+    width: auto;
+}
+
+.social-icons {
+    display: flex;
+    gap: 1rem;
+}
+
+ul {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    
+}
+
+section {
+    text-align: center;
+    margin: 2rem 15rem;
+    border: var(--border-outline);
+    background-color: var(--transparent-background);
+}
+
+
+.header {
+    text-align: center;
+    padding: 2rem;
+    margin-top: 10rem;
+    
+}
+
+h1 {
+    font-family: "Fredericka the Great", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 3rem;
+    margin-bottom: 1rem;
+
+    text-shadow: 5px 5px 3px rgba(208, 191, 169, 0.468);
+}
+
+h2 {
+    font-family: "Fredericka the Great", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+
+    text-shadow: 5px 5px 3px rgba(208, 191, 169, 0.468);
+}
+
+h3 {
+    font-family: "Fredericka the Great", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+    text-shadow: 5px 5px 3px rgba(208, 191, 169, 0.468);
+}
+
+p {
+    font-family: "Pangolin", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+
+    color: rgb(208, 191, 169);
+}
